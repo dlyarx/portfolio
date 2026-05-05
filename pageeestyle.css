@@ -1,0 +1,275 @@
+body {
+    font-family: arial, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+}
+
+header {
+    background-color: #333;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+nav a :hover {
+    text-decoration: underline;
+}
+
+section {
+    padding: 20px;
+    background: white;
+    margin: 20px;
+    border-radius: 5px;
+}
+
+img {
+    width: 300px;
+    /* Adjust the number to your liking */
+    height: auto;
+    /* Maintains the original aspect ratio */
+    border-radius: 8px;
+    /* Optional: adds nice rounded corners */
+    margin-left: 100px;
+}
+
+.container {
+    display: flex;
+    /* This aligns items horizontally */
+    align-items: center;
+    /* This centers them vertically relative to each other */
+    gap: 20px;
+    /* This adds space between the image and the text */
+    padding: 20px;
+}
+
+.profile-pic {
+    width: 200px;
+    /* Set the size you want here */
+    height: auto;
+    border-radius: 10px;
+    /* Optional: adds rounded corners */
+}
+
+.info-text {
+    flex: 1;
+    /* This allows the text to take up the remaining space */
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    margin: 0;
+    text-align: center;
+    /* This centers your text and images easily */
+}
+
+/* 2. Style the header and nav */
+header {
+    background-color: #333;
+    color: white;
+    padding: 20px;
+}
+
+nav a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+/* 3. The "Card" look */
+.profile-card {
+    background-color: white;
+    width: 80%;
+    /* Doesn't take up the whole screen */
+    max-width: 600px;
+    /* Keeps it from getting too wide on a PC */
+    margin: 40px auto;
+    /* Centers the card on the page */
+    padding: 30px;
+    border-radius: 15px;
+    /* Rounds the corners */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    /* Adds a light shadow */
+}
+
+/* 4. Resizing your images */
+.my-photo {
+    width: 140px;
+    /* Smaller width so they fit side-by-side */
+    height: 140px;
+    /* Keeps them square */
+    object-fit: cover;
+    /* This ensures your face isn't stretched */
+    border-radius: 10px;
+    margin: 5px;
+    /* Small gap between the two photos */
+}
+
+.bike-photo {
+    width: 250px;
+    /* Making the bike a bit smaller too */
+    height: auto;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+/* 5. Putting the first two images side-by-side */
+.photo-row {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+
+img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.sportfest-container {
+    display: flex;
+    flex-wrap: wrap;
+    /* This allows the text to move BELOW the image if the screen is too small */
+    justify-content: center;
+    gap: 30px;
+}
+
+.sport-img {
+    width: 350px;
+    flex-shrink: 0;
+    /* This stops the text from squishing the photo */
+    border-radius: 10px;
+}
+
+.sport-desc {
+    flex: 1;
+    /* Let the text take up the rest of the space */
+    text-align: left;
+    /* Makes the description easier to read when it's on the side */
+}
+
+.gallery-container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.gallery-intro h2 {
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+.gallery-intro p {
+    color: #666;
+    margin-bottom: 30px;
+    font-style: italic;
+}
+
+/* The Grid System */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+/* Styling the item container */
+.gallery-item {
+    background: #fff;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+/* Caption Text */
+.caption {
+    margin-top: 10px;
+    font-weight: bold;
+    color: #333;
+    font-size: 0.9rem;
+}
+
+.contact-container {
+    text-align: center;
+    padding: 40px 20px;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.contact-card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    margin-top: 20px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    /* Aligns them to a starting point */
+    width: 450px;
+    /* Keeps the group width consistent */
+    margin: 0 auto 30px auto;
+    /* Centers the whole block in the white card */
+    gap: 30px;
+    /* Consistent space between icon and text */
+}
+
+.contact-details h5 {
+    font-size: 1rem;
+    /* Bigger Label (FACEBOOK, etc) */
+    margin-bottom: 5px;
+}
+
+.contact-details a {
+    font-size: 1.2rem;
+    /* Bigger Link text */
+}
+
+.icon {
+    width: 80px;
+    /* Make sure this is the same for all three */
+    height: 80px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.contact-details h5 {
+    margin: 0;
+    color: #555;
+    font-size: 0.8rem;
+    text-align: left;
+}
+
+.contact-details a {
+    text-decoration: none;
+    color: #3498db;
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+.contact-details a:hover {
+    text-decoration: underline;
+}
+
+.phone-number {
+    margin-top: 20px;
+    border-top: 1px solid #eee;
+    padding-top: 15px;
+    color: #333;
+}
